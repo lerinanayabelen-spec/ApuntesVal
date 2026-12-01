@@ -27,5 +27,5 @@
 | RNF-01 | Rendimiento | La búsqueda y carga del catálogo tarda menos de 2 segundos | Pestaña Red (Network) de las DevTools |
 | RNF-02 | Responsive | Se ve y se usa bien en un ancho de 360 px | Modo dispositivo (360 px) de las DevTools |
 | RNF-03 | Usabilidad | Solicitar un préstamo se completa en 3 clics o menos | Prueba con un compañero contando clics |
-| RNF-04 | Seguridad | Solo admite PDF de hasta 10 MB y bloquea otros formatos | Subiendo archivos de prueba inválidos o pesados |
+| RNF-04 | Seguridad | Solo admite PDF de hasta 10 MB y bloquea otros formatos hasta 10 MB por archivo | Subiendo archivos de prueba inválidos o pesados |
 | RNF-05 | Accesibilidad | Formularios y botones tienen etiquetas accesibles | Comprobación con Lighthouse o inspector |
