@@ -14,7 +14,7 @@
 | RF-02 | ver la ficha de un recurso con su disponibilidad y descripción | Visitante | M |
 | RF-03 | registrarse e iniciar sesión con una cuenta de estudiante | Estudiante | M |
 | RF-04 | publicar un nuevo apunte o libro disponible para compartir o prestar | Estudiante | M |
-| RF-05 | solicitar el préstamo de un recurso disponible | Estudiante | M |
+| RF-05 | solicitar el préstamo de un recurso disponible por un plazo determinado | Estudiante | M |
 | RF-06 | cancelar una solicitud de préstamo que aún esté pendiente | Estudiante | S |
 | RF-07 | consultar el historial de préstamos activos y pasados | Estudiante | S |
 | RF-08 | aprobar o rechazar recursos subidos antes de mostrarlos en el catálogo | Moderador/a | M |
